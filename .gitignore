@@ -1,0 +1,28 @@
+# Images et disques volumineux
+*.iso
+*.vhd
+*.vhdx
+*.avhdx
+*.wim
+*.vmrs
+*.vmcx
+
+# Journaux et fichiers temporaires
+*.log
+*.tmp
+*.bak
+
+# Système
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Éditeurs
+.vscode/
+.idea/
+
+# Secrets éventuels
+*.key
+*.pfx
+*.pem
+secrets.*
